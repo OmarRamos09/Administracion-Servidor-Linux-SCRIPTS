@@ -1,0 +1,110 @@
+=========================================
+Fecha: Tue Jul  7 04:38:01 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:03 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:04 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:05 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:05 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:06 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:38:07 PM -05 2026
+Usuario: omarramos
+=========================================
+
+=========================================
+Fecha: Tue Jul  7 04:42:25 PM -05 2026
+Usuario: omarramos
+=========================================
+======================================
+INFORMACION DEL SISTEMA
+======================================
+
+Usuario actual:  omarramos
+Servidor:        srvdemonitoreo
+Fecha y hora:    Tue Jul  7 04:42:25 PM -05 2026
+Versión Kernel:  6.8.0-134-generic
+Arquitectura:    x86_64
+Version Ubuntu:  Ubuntu 24.04.4 LTS
+Direccion IP:    192.168.254.144 
+=========================================
+Fecha: Tue Jul  7 04:42:26 PM -05 2026
+Usuario: omarramos
+=========================================
+======================================
+INFORMACION DEL SISTEMA
+======================================
+
+Usuario actual:  omarramos
+Servidor:        srvdemonitoreo
+Fecha y hora:    Tue Jul  7 04:42:26 PM -05 2026
+Versión Kernel:  6.8.0-134-generic
+Arquitectura:    x86_64
+Version Ubuntu:  Ubuntu 24.04.4 LTS
+Direccion IP:    192.168.254.144 
+=========================================
+Fecha: Tue Jul  7 04:42:26 PM -05 2026
+Usuario: omarramos
+=========================================
+======================================
+INFORMACION DEL SISTEMA
+======================================
+
+Usuario actual:  omarramos
+Servidor:        srvdemonitoreo
+Fecha y hora:    Tue Jul  7 04:42:26 PM -05 2026
+Versión Kernel:  6.8.0-134-generic
+Arquitectura:    x86_64
+Version Ubuntu:  Ubuntu 24.04.4 LTS
+Direccion IP:    192.168.254.144 
+=========================================
+Fecha: Tue Jul  7 04:50:05 PM -05 2026
+Usuario: omarramos
+=========================================
+======================================
+INFORMACION DEL SISTEMA
+======================================
+
+Usuario actual:  omarramos
+Servidor:        srvdemonitoreo
+Fecha y hora:    Tue Jul  7 04:50:05 PM -05 2026
+Versión Kernel:  6.8.0-134-generic
+Arquitectura:    x86_64
+Version Ubuntu:  Ubuntu 24.04.4 LTS
+Direccion IP:    192.168.254.144 
+=========================================
+Fecha: Tue Jul  7 05:38:05 PM -05 2026
+Usuario: omarramos
+=========================================
+======================================
+INFORMACION DEL SISTEMA
+======================================
+
+Usuario actual:  omarramos
+Servidor:        srvdemonitoreo
+Fecha y hora:    Tue Jul  7 05:38:05 PM -05 2026
+Versión Kernel:  6.8.0-134-generic
+Arquitectura:    x86_64
+Version Ubuntu:  Ubuntu 24.04.4 LTS
+Direccion IP:    192.168.254.144 

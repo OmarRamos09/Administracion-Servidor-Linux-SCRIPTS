@@ -1,0 +1,126 @@
+=========================================
+Fecha: Tue Jul  7 04:44:30 PM -05 2026
+Usuario: omarramos
+=========================================
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Buscando archivos en /home creados/modificados en los últimos 7 días...
+
+Archivos encontrados:
+
+1) Archivo: .bash_history | Creado: 2026-07-07 | Usuario: omarramos
+2) Archivo: informacion.txt | Creado: 2026-07-07 | Usuario: omarramos
+3) Archivo: limpiar_archivos.txt | Creado: 2026-07-07 | Usuario: omarramos
+4) Archivo: control_recursos.txt | Creado: 2026-07-07 | Usuario: omarramos
+5) Archivo: limpiar_archivos.sh | Creado: 2026-07-07 | Usuario: omarramos
+6) Archivo: user_administrativos.txt | Creado: 2026-07-07 | Usuario: omarramos
+7) Archivo: .viminfo | Creado: 2026-07-07 | Usuario: omarramos
+8) Archivo: informacion.sh | Creado: 2026-07-07 | Usuario: omarramos
+9) Archivo: .sudo_as_admin_successful | Creado: 2026-07-06 | Usuario: omarramos
+10) Archivo: .lesshst | Creado: 2026-07-06 | Usuario: omarramos
+11) Archivo: motd.legal-displayed | Creado: 2026-07-06 | Usuario: omarramos
+12) Archivo: control_recursos.sh | Creado: 2026-07-07 | Usuario: omarramos
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Saliendo...
+=========================================
+Fecha: Tue Jul  7 04:50:23 PM -05 2026
+Usuario: omarramos
+=========================================
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Buscando archivos en /home creados/modificados en los últimos 7 días...
+
+Archivos encontrados:
+
+1) Archivo: .bash_history | Creado: 2026-07-07 | Usuario: omarramos
+2) Archivo: informacion.txt | Creado: 2026-07-07 | Usuario: omarramos
+3) Archivo: limpiar_archivos.txt | Creado: 2026-07-07 | Usuario: omarramos
+4) Archivo: control_recursos.txt | Creado: 2026-07-07 | Usuario: omarramos
+5) Archivo: administracion_scripts.sh | Creado: 2026-07-07 | Usuario: omarramos
+6) Archivo: limpiar_archivos.sh | Creado: 2026-07-07 | Usuario: omarramos
+7) Archivo: user_administrativos.txt | Creado: 2026-07-07 | Usuario: omarramos
+8) Archivo: .viminfo | Creado: 2026-07-07 | Usuario: omarramos
+9) Archivo: informacion.sh | Creado: 2026-07-07 | Usuario: omarramos
+10) Archivo: .sudo_as_admin_successful | Creado: 2026-07-06 | Usuario: omarramos
+11) Archivo: .lesshst | Creado: 2026-07-06 | Usuario: omarramos
+12) Archivo: motd.legal-displayed | Creado: 2026-07-06 | Usuario: omarramos
+13) Archivo: control_recursos.sh | Creado: 2026-07-07 | Usuario: omarramos
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Saliendo...
+=========================================
+Fecha: Tue Jul  7 05:40:55 PM -05 2026
+Usuario: omarramos
+=========================================
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Buscando archivos en /home creados/modificados en los últimos 7 días...
+
+Archivos encontrados:
+
+1) Archivo: .bash_history | Creado: 2026-07-07 | Usuario: omarramos
+2) Archivo: informacion.txt | Creado: 2026-07-07 | Usuario: omarramos
+3) Archivo: limpiar_archivos.txt | Creado: 2026-07-07 | Usuario: omarramos
+4) Archivo: control_recursos.txt | Creado: 2026-07-07 | Usuario: omarramos
+5) Archivo: administracion_scripts.sh | Creado: 2026-07-07 | Usuario: omarramos
+6) Archivo: limpiar_archivos.sh | Creado: 2026-07-07 | Usuario: omarramos
+7) Archivo: user_administrativos.txt | Creado: 2026-07-07 | Usuario: omarramos
+8) Archivo: .viminfo | Creado: 2026-07-07 | Usuario: omarramos
+9) Archivo: informacion.sh | Creado: 2026-07-07 | Usuario: omarramos
+10) Archivo: .sudo_as_admin_successful | Creado: 2026-07-06 | Usuario: omarramos
+11) Archivo: .lesshst | Creado: 2026-07-06 | Usuario: omarramos
+12) Archivo: motd.legal-displayed | Creado: 2026-07-06 | Usuario: omarramos
+13) Archivo: control_recursos.sh | Creado: 2026-07-07 | Usuario: omarramos
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: 
+Seleccione el número del archivo que desea eliminar: 
+Archivo seleccionado:
+/home/omarramos/user_administrativos.txt
+¿Está seguro de eliminarlo? (S/N): Archivo eliminado correctamente.
+
+==============================
+   LIMPIADOR DE ARCHIVOS
+==============================
+1) Buscar archivos últimos 7 días
+2) Eliminar archivo
+3) Salir
+==============================
+Seleccione una opción: Saliendo...
